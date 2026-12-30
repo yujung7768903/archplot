@@ -22,6 +22,8 @@ CHROME_CANDIDATES = [
     r"C:\Program Files\Google\Chrome\Application\chrome.exe",
     r"C:\Program Files (x86)\Google\Chrome\Application\chrome.exe",
     os.path.expandvars(r"%LOCALAPPDATA%\Google\Chrome\Application\chrome.exe"),
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+    "/Applications/Chromium.app/Contents/MacOS/Chromium",
     os.path.expanduser("~/.cache/ms-playwright/chromium-1234/chrome-linux64/chrome"),
     os.path.expanduser("~/.cache/puppeteer/chrome/linux-152.0.7977.42/chrome-linux64/chrome"),
 ]
